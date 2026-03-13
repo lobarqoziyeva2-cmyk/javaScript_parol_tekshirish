@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <style>
+        p{
+            visibility: hidden;
+            margin: 0px;
+            color: red;
+        }
+     </style>
+</head>
+<body>
+    parol: <input id="inp" type="text" oninput="tekshir()">
+    <p id="tim">10 ta belgidan kam bo'lmasin </p>
+
+    <script>
+        function tekshir(){
+            let inputTegi=document.getElementById('inp')
+            let belgilarSoni =inputTegi.value.length
+            if (belgilarSoni <10){
+                inputTegi.style.border="3px solid red"
+                document.getElementById('tim').style.visibility="visible"
+            }
+            else{
+                inputTegi.style.border="3px solid green"
+                document.getElementById('tim').style.visibility="hidden"
+            }
+            
+            
+        }
+    </script>
+</body>
+</html>
